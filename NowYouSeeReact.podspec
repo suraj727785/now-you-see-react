@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name             = 'NowYouSeeReact'
-  s.version          = '1.1.1'
+  s.version          = '1.1.2'
   s.summary          = 'View tracking framework for React Native on iOS'
   
   s.description      = <<-DESC
